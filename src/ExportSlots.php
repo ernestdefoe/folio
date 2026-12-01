@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Folio;
+namespace ErnestDefoe\Folio;
 
 use Flarum\User\User;
 use Illuminate\Contracts\Cache\Repository;

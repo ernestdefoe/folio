@@ -35,12 +35,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Folio\\": "src/"
-        }
+            "ErnestDefoe\\Folio\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Folio\\Tests\\": "tests/"
+            "ErnestDefoe\\Folio\\Tests\\": "tests/"
         }
     },
     "extra": {

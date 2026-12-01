@@ -58,17 +58,17 @@ The dialog remembers each reader's last choices.
 Content that isn't plain HTML (a poll, an event card) can supply a static version of itself for exports:
 
 ```php
-use Ernestdefoe\Folio\Event\PreparingPost;
+use ErnestDefoe\Folio\Event\PreparingPost;
 
 (new Extend\Event())->listen(PreparingPost::class, function (PreparingPost $event) {
     $event->html .= '<p>Poll results: …</p>'; // or $event->skip = true;
 }),
 ```
 
-A new export format (EPUB, say) implements `Ernestdefoe\Folio\Format\Format` and is registered with:
+A new export format (EPUB, say) implements `ErnestDefoe\Folio\Format\Format` and is registered with:
 
 ```php
-(new \Ernestdefoe\Folio\Extend\Folio())->format(EpubFormat::class),
+(new \ErnestDefoe\Folio\Extend\Folio())->format(EpubFormat::class),
 ```
 
 It appears in the dialog with its own on/off switch.

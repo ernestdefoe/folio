@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Folio\Export;
+namespace ErnestDefoe\Folio\Export;
 
 /** What the reader picked in the export dialog. */
 class ExportOptions

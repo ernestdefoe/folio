@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Folio\Export;
+namespace ErnestDefoe\Folio\Export;
 
 /**
  * Downloads an image for embedding, and refuses anything that could turn an

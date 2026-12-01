@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Folio\Export;
+namespace ErnestDefoe\Folio\Export;
 
 /** Parse a fragment and serialise it back, without libxml's encoding and wrapper surprises. */
 final class Html

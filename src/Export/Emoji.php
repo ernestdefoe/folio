@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Folio\Export;
+namespace ErnestDefoe\Folio\Export;
 
 /**
  * Emoji typed as characters, drawn as images — for the PDF.

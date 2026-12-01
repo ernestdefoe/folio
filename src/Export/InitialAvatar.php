@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Folio\Export;
+namespace ErnestDefoe\Folio\Export;
 
 /**
  * The letter-in-a-circle for a member with no avatar, drawn as an image.

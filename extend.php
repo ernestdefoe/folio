@@ -4,9 +4,9 @@
  * Folio — export a discussion as a PDF, a Word document or Markdown.
  */
 
-use Ernestdefoe\Folio\Api\ExportController;
-use Ernestdefoe\Folio\Format\FormatRegistry;
-use Ernestdefoe\Folio\Throttle;
+use ErnestDefoe\Folio\Api\ExportController;
+use ErnestDefoe\Folio\Format\FormatRegistry;
+use ErnestDefoe\Folio\Throttle;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Api\Resource\ForumResource;
@@ -24,7 +24,7 @@ return [
     new Extend\Locales(__DIR__.'/locale'),
 
     (new Extend\ServiceProvider())
-        ->register(\Ernestdefoe\Folio\FolioServiceProvider::class),
+        ->register(\ErnestDefoe\Folio\FolioServiceProvider::class),
 
     (new Extend\Settings())
         ->default('ernestdefoe-folio.format_pdf', true)
@@ -56,7 +56,7 @@ return [
             // Admin page only: whether PDFs can set CJK, Arabic, Hebrew and the like.
             Schema\Boolean::make('folioMpdf')
                 ->visible(fn ($model, Context $context) => $context->getActor()->isAdmin())
-                ->get(fn () => \Ernestdefoe\Folio\Export\ComplexScripts::engineAvailable()),
+                ->get(fn () => \ErnestDefoe\Folio\Export\ComplexScripts::engineAvailable()),
         ]),
 
     (new Extend\Routes('api'))

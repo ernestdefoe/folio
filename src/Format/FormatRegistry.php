@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Folio\Format;
+namespace ErnestDefoe\Folio\Format;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Contracts\Container\Container;

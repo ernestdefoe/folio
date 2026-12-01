@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Folio\Event;
+namespace ErnestDefoe\Folio\Event;
 
-use Ernestdefoe\Folio\Export\ExportOptions;
+use ErnestDefoe\Folio\Export\ExportOptions;
 use Flarum\Post\CommentPost;
 
 /**

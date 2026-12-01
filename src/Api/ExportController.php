@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Folio\Api;
+namespace ErnestDefoe\Folio\Api;
 
-use Ernestdefoe\Folio\Export\DocumentBuilder;
-use Ernestdefoe\Folio\Export\ExportOptions;
-use Ernestdefoe\Folio\Export\UnsupportedScript;
-use Ernestdefoe\Folio\ExportSlots;
-use Ernestdefoe\Folio\Format\FormatRegistry;
+use ErnestDefoe\Folio\Export\DocumentBuilder;
+use ErnestDefoe\Folio\Export\ExportOptions;
+use ErnestDefoe\Folio\Export\UnsupportedScript;
+use ErnestDefoe\Folio\ExportSlots;
+use ErnestDefoe\Folio\Format\FormatRegistry;
 use Flarum\Discussion\Discussion;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;

@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Folio;
+namespace ErnestDefoe\Folio;
 
-use Ernestdefoe\Folio\Format\DocxFormat;
-use Ernestdefoe\Folio\Format\FormatRegistry;
-use Ernestdefoe\Folio\Format\MarkdownFormat;
-use Ernestdefoe\Folio\Format\PdfFormat;
+use ErnestDefoe\Folio\Format\DocxFormat;
+use ErnestDefoe\Folio\Format\FormatRegistry;
+use ErnestDefoe\Folio\Format\MarkdownFormat;
+use ErnestDefoe\Folio\Format\PdfFormat;
 use Flarum\Foundation\AbstractServiceProvider;
 
 class FolioServiceProvider extends AbstractServiceProvider

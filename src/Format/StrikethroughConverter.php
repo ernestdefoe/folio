@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Folio\Format;
+namespace ErnestDefoe\Folio\Format;
 
 use League\HTMLToMarkdown\Converter\ConverterInterface;
 use League\HTMLToMarkdown\ElementInterface;

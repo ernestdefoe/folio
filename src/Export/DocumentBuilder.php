@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Folio\Export;
+namespace ErnestDefoe\Folio\Export;
 
 use Carbon\Carbon;
-use Ernestdefoe\Folio\Event\PreparingPost;
+use ErnestDefoe\Folio\Event\PreparingPost;
 use Flarum\Discussion\Discussion;
 use Flarum\Foundation\Config;
 use Flarum\Http\UrlGenerator;
@@ -17,6 +17,8 @@ use Psr\Http\Message\ServerRequestInterface;
 
 class DocumentBuilder
 {
+    private const OLD_PREPARING_POST = 'Ernestdefoe\\Folio\\Event\\PreparingPost'; // standards-ok: compat spelling
+
     public function __construct(
         private SettingsRepositoryInterface $settings,
         private Config $config,
@@ -63,6 +65,11 @@ class DocumentBuilder
 
             $event = new PreparingPost($post, $post->formatContent($request), $options);
             $this->events->dispatch($event);
+            // Listener names match letter for letter: an extension written before Folio's namespace became
+            // ErnestDefoe\ (it was Ernestdefoe\) still hears the event, once. standards-ok: compat spelling.
+            if ($this->events->hasListeners(self::OLD_PREPARING_POST)) {
+                $this->events->dispatch(self::OLD_PREPARING_POST, [$event]);
+            }
 
             if ($event->skip) {
                 continue;

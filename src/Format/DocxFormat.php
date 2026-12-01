@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Folio\Format;
+namespace ErnestDefoe\Folio\Format;
 
-use Ernestdefoe\Folio\Export\Document;
-use Ernestdefoe\Folio\Export\Html;
-use Ernestdefoe\Folio\Export\ImageEmbedder;
-use Ernestdefoe\Folio\Export\InitialAvatar;
+use ErnestDefoe\Folio\Export\Document;
+use ErnestDefoe\Folio\Export\Html;
+use ErnestDefoe\Folio\Export\ImageEmbedder;
+use ErnestDefoe\Folio\Export\InitialAvatar;
 use Flarum\Foundation\Paths;
 use Flarum\Locale\TranslatorInterface;
 use PhpOffice\PhpWord\Element\Section;

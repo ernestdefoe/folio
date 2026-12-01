@@ -1,13 +1,13 @@
 <?php
 
-namespace Ernestdefoe\Folio\Format;
+namespace ErnestDefoe\Folio\Format;
 
 use Dompdf\Dompdf;
 use Dompdf\Options;
-use Ernestdefoe\Folio\Export\ComplexScripts;
-use Ernestdefoe\Folio\Export\Document;
-use Ernestdefoe\Folio\Export\HtmlRenderer;
-use Ernestdefoe\Folio\Export\UnsupportedScript;
+use ErnestDefoe\Folio\Export\ComplexScripts;
+use ErnestDefoe\Folio\Export\Document;
+use ErnestDefoe\Folio\Export\HtmlRenderer;
+use ErnestDefoe\Folio\Export\UnsupportedScript;
 use Flarum\Foundation\Paths;
 use Flarum\Locale\TranslatorInterface;
 

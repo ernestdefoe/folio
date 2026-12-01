@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Folio\Format;
+namespace ErnestDefoe\Folio\Format;
 
-use Ernestdefoe\Folio\Export\Document;
-use Ernestdefoe\Folio\Export\Html;
+use ErnestDefoe\Folio\Export\Document;
+use ErnestDefoe\Folio\Export\Html;
 use Flarum\Locale\TranslatorInterface;
 use League\HTMLToMarkdown\Converter\TableConverter;
 use League\HTMLToMarkdown\HtmlConverter;

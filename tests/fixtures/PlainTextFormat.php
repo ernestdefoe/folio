@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Folio\Tests\fixtures;
+namespace ErnestDefoe\Folio\Tests\fixtures;
 
-use Ernestdefoe\Folio\Export\Document;
-use Ernestdefoe\Folio\Format\Format;
+use ErnestDefoe\Folio\Export\Document;
+use ErnestDefoe\Folio\Format\Format;
 
 /** A format another extension might add through the Folio extender. */
 class PlainTextFormat implements Format

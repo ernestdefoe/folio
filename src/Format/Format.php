@@ -1,15 +1,15 @@
 <?php
 
-namespace Ernestdefoe\Folio\Format;
+namespace ErnestDefoe\Folio\Format;
 
-use Ernestdefoe\Folio\Export\Document;
+use ErnestDefoe\Folio\Export\Document;
 
 /**
  * One kind of file a discussion can be exported as.
  *
  * Another extension adds its own with the Folio extender:
  *
- *     (new \Ernestdefoe\Folio\Extend\Folio())->format(MyEpubFormat::class)
+ *     (new \ErnestDefoe\Folio\Extend\Folio())->format(MyEpubFormat::class)
  *
  * It then appears in the export dialog, and gets an on/off switch in Folio's
  * settings under `ernestdefoe-folio.format_<key>`.

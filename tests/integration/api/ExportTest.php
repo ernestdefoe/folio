@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Folio\Tests\integration\api;
+namespace ErnestDefoe\Folio\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Folio\Event\PreparingPost;
-use Ernestdefoe\Folio\Extend\Folio;
-use Ernestdefoe\Folio\Tests\fixtures\PlainTextFormat;
+use ErnestDefoe\Folio\Event\PreparingPost;
+use ErnestDefoe\Folio\Extend\Folio;
+use ErnestDefoe\Folio\Tests\fixtures\PlainTextFormat;
 use Flarum\Discussion\Discussion;
 use Flarum\Extend;
 use Flarum\Group\Group;
@@ -174,5 +174,28 @@ class ExportTest extends TestCase
 
         $this->assertSame(200, $response->getStatusCode());
         $this->assertSame('Match/day: "review": 1 posts', (string) $response->getBody());
+    }
+
+    #[Test]
+    public function a_listener_written_for_the_old_namespace_spelling_still_hears_the_event_once()
+    {
+        $old = $new = 0;
+        $this->extend(
+            (new Folio())->format(PlainTextFormat::class),
+            (new Extend\Event())
+                ->listen(PreparingPost::class, function () use (&$new) {
+                    $new++;
+                })
+                ->listen('Ernestdefoe\\Folio\\Event\\PreparingPost', function (PreparingPost $event) use (&$old) {
+                    $old++;
+                    $event->skip = $event->post->number === 2;
+                })
+        );
+
+        $response = $this->export(1, 2, ['format' => 'txt']);
+
+        $this->assertSame('Match/day: "review": 1 posts', (string) $response->getBody());
+        $this->assertGreaterThan(0, $new);
+        $this->assertSame($new, $old, 'the old name is heard once for each post, like the new one');
     }
 }
